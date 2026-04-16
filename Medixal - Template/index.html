@@ -6,7 +6,8 @@
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="ThemeDox">
+  <meta name="description" content="Dr. Beyrək Abbaszadə – Bakıda ürək-damar cərrahı. Koronar bypass, qapaq əməliyyatı, aorta anevrizması cərrahiyyəsi. Lux International Hospital. Randevu: *3060.">
+  <meta name="author" content="drbeyrek.az">
   <!-- Favicon Icon -->
   <link rel="icon" href="assets/img/favicon.png">
   <!-- Site Title -->
@@ -21,6 +22,16 @@
   <link rel="stylesheet" href="assets/css/jquery-timepicker.min.css">
   <link rel="stylesheet" href="assets/css/select2.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    @keyframes hb { 0%,100%{transform:scale(1);} 14%{transform:scale(1.18);} 28%{transform:scale(1);} 42%{transform:scale(1.12);} 56%{transform:scale(1);} }
+    .hero-heart-icon { animation: hb 1.6s ease infinite; display:inline-block; }
+    @keyframes ecg-draw { from{stroke-dashoffset:600} to{stroke-dashoffset:0} }
+    .ecg-line { stroke-dasharray:600; stroke-dashoffset:600; animation: ecg-draw 2.4s ease forwards 0.8s; }
+    @keyframes pulse-ring { 0%{transform:scale(0.85);opacity:0.6;} 100%{transform:scale(1.25);opacity:0;} }
+    .pulse-ring { animation: pulse-ring 2s ease-out infinite; }
+    .hero-stat-card { background:rgba(255,255,255,0.1); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,0.22); border-radius:16px; padding:18px 14px; text-align:center; transition:transform 0.2s,background 0.2s; }
+    .hero-stat-card:hover { background:rgba(255,255,255,0.18); transform:translateY(-4px); }
+  </style>
 </head>
 <body>
   <div class="cs_preloader">
@@ -87,18 +98,57 @@
   </div>
   <!-- End Header Section -->
   <!-- Start Hero Section -->
-  <section class="cs_hero cs_style_1 cs_bg_filed position-relative" data-src="assets/img/hero_bg_1.jpeg">
+  <section class="cs_hero cs_style_1 position-relative" style="background: linear-gradient(135deg, #0f2540 0%, #1A3A5C 45%, #1565C0 100%);" >
     <div class="cs_hero_overlay position-absolute"></div>
     <div class="container">
-      <div class="cs_hero_content_wrapper">
-        <div class="cs_hero_content wow fadeInRight" data-wow-duration="0.9s" data-wow-delay="0.25s">
+      <div class="cs_hero_content_wrapper" style="display:flex;align-items:center;justify-content:space-between;gap:40px;">
+        <div class="cs_hero_content wow fadeInRight" data-wow-duration="0.9s" data-wow-delay="0.25s" style="flex:1;max-width:600px;">
           <h3 class="cs_hero_title_mini cs_fs_18 cs_white_color cs_semibold">Dr. Beyrək Abbaszadə – Mütəxəssis Ürək-Damar Cərrahı | Açıq və Qapalı Ürək Əməliyyatları</h3>
           <h1 class="cs_hero_title cs_fs_72 cs_white_color">Ürəyinizi Peşəkarlara Etibar Edin</h1>
           <p class="cs_hero_subtitle cs_fs_20 cs_medium cs_white_color cs_heading_font">Ürək-damar xəstəliklərinin beynəlxalq protokollarla cərrahi müalicəsi. Koronar bypass, aorta anevrizması, ürək qapaq cərrahiyyəsi və anadangəlmə qüsurların aradan qaldırılmasında etibarlı mütəxəssis yanaşması. Açıq ürək əməliyyatından minimal invaziv prosedurlaradək – hər bir müdaxilədə peşəkarlıq, dəqiqlik və şəfqəti birləşdiririk.</p>
-          <div class="cs_btns_group">
-            <a href="appointment.html" class="cs_btn cs_style_1 cs_fs_18 cs_semibold cs_accent_bg cs_radius_100"><span class="cs_btn_text">Randevu Al</span></a>
+          <div class="cs_btns_group" style="display:flex;flex-wrap:wrap;flex-direction:row;gap:12px;">
+            <a href="appointment.html" class="cs_btn cs_style_1 cs_fs_18 cs_semibold cs_radius_100" style="background:transparent;border:2px solid #fff;"><span class="cs_btn_text cs_white_color">Randevu Al</span></a>
             <a href="services.html" class="cs_btn cs_style_1 cs_fs_18 cs_semibold cs_radius_100" style="background:transparent;border:2px solid #fff;"><span class="cs_btn_text cs_white_color">Xidmətlərə Bax</span></a>
             <a href="tel:3060" class="cs_btn cs_style_1 cs_fs_18 cs_semibold cs_radius_100" style="background:transparent;border:2px solid #fff;"><span class="cs_btn_text cs_white_color"><i class="fa-solid fa-phone"></i> 3060 Zəng Et</span></a>
+          </div>
+        </div>
+        <div class="cs_hero_img_wrap wow fadeInLeft d-none d-lg-block" data-wow-duration="0.9s" data-wow-delay="0.3s">
+          <div style="width:400px;display:flex;flex-direction:column;align-items:center;gap:22px;">
+            <!-- Heart icon with pulse rings -->
+            <div style="position:relative;width:150px;height:150px;display:flex;align-items:center;justify-content:center;">
+              <div class="pulse-ring" style="position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,255,255,0.35);"></div>
+              <div class="pulse-ring" style="position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(255,255,255,0.18);animation-delay:0.6s;"></div>
+              <div style="width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center;">
+                <i class="fa-solid fa-heart hero-heart-icon" style="font-size:52px;color:#e84545;filter:drop-shadow(0 0 16px rgba(232,69,69,0.75));"></i>
+              </div>
+            </div>
+            <!-- ECG line -->
+            <svg viewBox="0 0 380 48" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:48px;">
+              <polyline class="ecg-line" points="0,24 55,24 75,24 90,6 100,42 110,4 122,44 134,24 200,24 218,14 232,24 380,24" stroke="rgba(255,255,255,0.65)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <!-- Stats grid 2x2 -->
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;">
+              <div class="hero-stat-card">
+                <i class="fa-solid fa-heart-pulse" style="font-size:26px;color:#fff;display:block;margin-bottom:8px;"></i>
+                <div class="hero-counter" data-target="500" data-suffix="+" style="font-size:30px;font-weight:700;color:#fff;line-height:1.1;">0+</div>
+                <div style="font-size:12px;color:rgba(255,255,255,0.72);margin-top:5px;">Əməliyyat</div>
+              </div>
+              <div class="hero-stat-card">
+                <i class="fa-solid fa-hospital" style="font-size:26px;color:#fff;display:block;margin-bottom:8px;"></i>
+                <div class="hero-counter" data-target="3" data-suffix="" style="font-size:30px;font-weight:700;color:#fff;line-height:1.1;">0</div>
+                <div style="font-size:12px;color:rgba(255,255,255,0.72);margin-top:5px;">Tibb Müəssisəsi</div>
+              </div>
+              <div class="hero-stat-card">
+                <i class="fa-solid fa-user-doctor" style="font-size:26px;color:#fff;display:block;margin-bottom:8px;"></i>
+                <div class="hero-counter" data-target="15" data-suffix="+" style="font-size:30px;font-weight:700;color:#fff;line-height:1.1;">0+</div>
+                <div style="font-size:12px;color:rgba(255,255,255,0.72);margin-top:5px;">İl Təcrübə</div>
+              </div>
+              <div class="hero-stat-card">
+                <i class="fa-solid fa-shield-heart" style="font-size:26px;color:#fff;display:block;margin-bottom:8px;"></i>
+                <div class="hero-counter" data-target="98" data-suffix="%" style="font-size:30px;font-weight:700;color:#fff;line-height:1.1;">0%</div>
+                <div style="font-size:12px;color:rgba(255,255,255,0.72);margin-top:5px;">Uğur Faizi</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -109,22 +159,18 @@
           <path d="M123.519 38.592C123.444 34.6503 123.372 30.9264 123.372 27.3243C123.372 24.5018 121.085 22.214 118.262 22.214C96.4073 22.214 79.7679 15.9326 65.8979 2.44702C63.9138 0.517212 60.7564 0.518112 58.7729 2.44702C44.9045 15.9326 28.2677 22.214 6.41438 22.214C3.59191 22.214 1.30378 24.5018 1.30378 27.3243C1.30378 30.9273 1.2332 34.6524 1.15748 38.595C0.45716 75.2777 -0.50214 125.517 60.6615 146.718C61.204 146.906 61.7696 147 62.3351 147C62.9006 147 63.4667 146.906 64.0086 146.718C125.177 125.516 124.219 75.2756 123.519 38.592Z" fill="currentColor" fill-opacity="0.11" stroke="white" stroke-miterlimit="10" />
         </svg>
       </div>
-      <div class="cs_hero_doctorbox_content">
-        <div class="cs_hero_doctorbox_thumbnail">
-          <img src="assets/img/doctor_group_1.png" alt="Image">
-        </div>
+      <div class="cs_hero_doctorbox_content" style="justify-content:center;gap:4px;">
+        <i class="fa-solid fa-hospital" style="font-size:22px;color:rgba(255,255,255,0.85);margin-bottom:2px;"></i>
         <h3 class="cs_hero_doctorbox_title cs_fs_24 cs_bold cs_white_color mb-0">3</h3>
-        <p class="cs_hero_doctorbox_subtitle cs_fs_14 mb-0">Tibb Müəssisəsi</p>
+        <p class="cs_hero_doctorbox_subtitle cs_fs_14 mb-0" style="text-align:center;">Tibb Müəssisəsi</p>
       </div>
     </div>
-    <div class="cs_hero_patientbox cs_accent_bg position-absolute wow fadeInRight" data-wow-duration="0.9s" data-wow-delay="0.5s">
-      <div class="cs_hero_patientbox_content">
-        <div class="cs_hero_patientbox_thumb">
-          <img src="assets/img/patient_group_1.png" alt="Image">
-        </div>
-        <div class="cs_hero_patientbox_info">
+    <div class="cs_hero_patientbox position-absolute wow fadeInRight" data-wow-duration="0.9s" data-wow-delay="0.5s" style="background:rgba(255,255,255,0.12);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.25);bottom:100px;right:5%;">
+      <div class="cs_hero_patientbox_content" style="justify-content:center;align-items:center;gap:8px;">
+        <i class="fa-solid fa-shield-heart" style="font-size:22px;color:#fff;flex-shrink:0;"></i>
+        <div class="cs_hero_patientbox_info" style="text-align:center;">
           <h3 class="cs_hero_patientbox_title cs_fs_24 cs_bold cs_white_color mb-0">150+</h3>
-          <p class="cs_hero_patientbox_subtitle cs_white_color mb-0">Uğurlu Əməliyyat</p>
+          <p class="cs_hero_patientbox_subtitle cs_white_color mb-0" style="opacity:0.85;">Uğurlu Əməliyyat</p>
         </div>
       </div>
     </div>
@@ -136,30 +182,6 @@
   </section>
   <!-- End Hero Section -->
 
-  <!-- Start Stats Section -->
-  <section class="cs_stats_strip cs_accent_bg">
-    <div class="container">
-      <div class="row cs_gap_y_30 text-center py-4">
-        <div class="col-6 col-md-3">
-          <h3 class="cs_fs_48 cs_bold cs_white_color mb-0">150+</h3>
-          <p class="cs_white_color mb-0">Uğurlu Əməliyyat</p>
-        </div>
-        <div class="col-6 col-md-3">
-          <h3 class="cs_fs_48 cs_bold cs_white_color mb-0">3</h3>
-          <p class="cs_white_color mb-0">Tibb Müəssisəsi</p>
-        </div>
-        <div class="col-6 col-md-3">
-          <h3 class="cs_fs_48 cs_bold cs_white_color mb-0">İLK</h3>
-          <p class="cs_white_color mb-0">Şirvanda Açıq Ürək</p>
-        </div>
-        <div class="col-6 col-md-3">
-          <h3 class="cs_fs_48 cs_bold cs_white_color mb-0">100%</h3>
-          <p class="cs_white_color mb-0">Peşəkar Komanda</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Stats Section -->
 
   <!-- Start About Section -->
   <section class="cs_about cs_style_1 position-relative" id="about">
@@ -169,7 +191,7 @@
         <div class="col-lg-6">
           <div class="cs_about_thumbnail">
             <div class="cs_about_thumbnail_1">
-              <img src="assets/img/about_1.jpg" alt="Image">
+              <img src="https://plus.unsplash.com/premium_photo-1718349374495-b1d09644f973?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGVhcnQlMjBpbmQlMjBtZWRpY3xlbnwwfHwwfHx8MA%3D%3D" alt="Image" style="width:100%;height:692px;object-fit:cover;border-radius:24px 80px 24px 80px;">
               <a href="https://www.youtube.com/embed/rRid6GCJtgc" class="cs_player_btn cs_style_1 cs_video_open">
                 <span class="cs_player_btn_icon cs_center">
                   <img src="assets/img/icons/player_icon.svg" alt="Icon">
@@ -178,7 +200,7 @@
               </a>
             </div>
             <div class="cs_about_thumbnail_2">
-              <img src="assets/img/about_2.jpg" alt="About Image">
+              <img src="https://images.unsplash.com/photo-1640876777012-bdb00a6323e2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aGVhcnQlMjBvcGVyYXRpb25zfGVufDB8fDB8fHww" alt="About Image" style="width:525px;height:318px;object-fit:cover;border-radius:80px 24px 80px 24px;">
               <svg class="cs_about_thumbnail_shape_2 cs_accent_color" width="123" height="125" viewBox="0 0 123 125" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle opacity="0.3" cx="73" cy="75" r="49.5" stroke="currentColor" stroke-dasharray="4 4"/>
                 <circle opacity="0.3" cx="62" cy="50" r="49.5" stroke="currentColor" stroke-dasharray="4 4"/>
@@ -257,7 +279,7 @@
         <h2 class="cs_section_title cs_white_color cs_fs_48 mb-0">Niyə Dr. Beyrək?</h2>
       </div>
       <div class="cs_height_50 cs_height_lg_40"></div>
-      <div class="row cs_gap_y_40">
+      <div class="row cs_gap_y_40 align-items-stretch">
         <div class="col-xl-3 col-md-6 wow fadeInUp" data-wow-duration="0.9s" data-wow-delay="0.1s">
           <div class="cs_iconbox cs_style_2">
             <div class="cs_iconbox_icon cs_center">
@@ -384,7 +406,7 @@
         <div class="col-lg-6">
           <div class="cs_testimonial_left">
             <div class="cs_testimonial_thumbnail">
-              <img src="assets/img/testimonial_thumbnail_1.jpeg" alt="Testimonial Image">
+              <img src="https://plus.unsplash.com/premium_photo-1702598677671-a558f7bfefff?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQwfHx8ZW58MHx8fHx8" alt="Testimonial Image" style="width:100%;height:480px;object-fit:cover;">
             </div>
           </div>
         </div>
@@ -490,8 +512,9 @@
             </div>
             <div class="cs_social_btns cs_style_1">
               <a href="#" class="cs_center"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="#" class="cs_center"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://instagram.com/dr.beyrek" target="_blank" rel="noopener" class="cs_center"><i class="fa-brands fa-instagram"></i></a>
               <a href="#" class="cs_center"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" class="cs_center"><i class="fa-brands fa-linkedin-in"></i></a>
             </div>
           </div>
         </div>
@@ -591,5 +614,43 @@
   <script src="assets/js/select2.min.js"></script>
   <script src="assets/js/ripples.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      function animateCounters() {
+        var counters = document.querySelectorAll('.hero-counter');
+        counters.forEach(function (el) {
+          var target = parseInt(el.getAttribute('data-target'), 10);
+          var suffix = el.getAttribute('data-suffix') || '';
+          var duration = 1800;
+          var startTime = null;
+
+          function easeOutQuart(t) {
+            return 1 - Math.pow(1 - t, 4);
+          }
+
+          function step(timestamp) {
+            if (!startTime) startTime = timestamp;
+            var elapsed = timestamp - startTime;
+            var progress = Math.min(elapsed / duration, 1);
+            var current = Math.floor(easeOutQuart(progress) * target);
+            el.textContent = current + suffix;
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            } else {
+              el.textContent = target + suffix;
+            }
+          }
+
+          requestAnimationFrame(step);
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', animateCounters);
+      } else {
+        animateCounters();
+      }
+    })();
+  </script>
 </body>
 </html>
